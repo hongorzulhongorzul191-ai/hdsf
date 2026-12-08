@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Миний Жижиг Сайт</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background-color: #f9fafb;
+    }
+
+    header {
+      background-color: #111827;
+      color: #ffffff;
+      padding: 18px 24px;
+    }
+
+    .nav {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: bold;
+      text-decoration: none;
+      color: #ffffff;
+    }
+
+    nav a {
+      color: #d1d5db;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    .hero {
+      max-width: 960px;
+      margin: 48px auto;
+      padding: 40px 24px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #4b5563;
+      max-width: 600px;
+      margin: 0 auto 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #2563eb;
+      color: #ffffff;
+      padding: 10px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    .section {
+      max-width: 960px;
+      margin: 0 auto 48px;
+      padding: 0 24px;
+    }
+
+    .section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      color: #4b5563;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #6b7280;
+      font-size: 0.9rem;
+      border-top: 1px solid #e5e7eb;
+      background: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a href="#" class="logo">МинийСайт</a>
+      <nav>
+        <a href="#about">Тухай</a>
+        <a href="#services">Үйлчилгээ</a>
+        <a href="#contact">Холбоо барих</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Сайн байна уу! Энэ бол миний жижиг сайт</h1>
+      <p>
+        Энэ загварыг ашиглан өөрийн танилцуулга, бүтээгдэхүүн эсвэл төслийн мэдээллийг хурдан байршуулах боломжтой.
+      </p>
+      <a href="#contact" class="btn">Холбогдох</a>
+    </section>
+
+    <section id="about" class="section">
+      <h2>Бидний тухай</h2>
+      <div class="card">
+        <p>
+          Энгийн, ойлгомжтой, гар утас болон компьютер дээр зөв харагдах (responsive) вэб хуудасны суурь бүтэц юм.
+        </p>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Үйлчилгээ / Онцлог</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Хурдан ажиллагаа</h3>
+          <p>Нэмэлт хүнд сан ашиглаагүй тул хурдан ачаална.</p>
+        </div>
+        <div class="card">
+          <h3>Хялбар засвар</h3>
+          <p>Текст, өнгө болон хэсгүүдийг өөрийн хэрэгцээнд тааруулж өөрчлөхөд амархан.</p>
+        </div>
+        <div class="card">
+          <h3>Бүх дэлгэцэд тохиромжтой</h3>
+          <p>Утас, таблет болон компьютер дээр автоматаар зохицно.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Холбоо барих</h2>
+      <div class="card">
+        <p>Имэйл: example@domain.mn</p>
+        <p>Утас: +976 9900-0000</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 МинийСайт. Бүх эрх хуулиар хамгаалагдсан.
+  </footer>
+</body>
+</html>
